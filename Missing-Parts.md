@@ -13,3 +13,9 @@ Most Snake games have borders in the playable area to limit the movement of the 
 
 -Border to layout the playing field for the snake to move in and the generation of food/item<br/>
 -Detection if the snake hits the border (would cause game over)
+
+### High Score
+Some versions of the Snake game have a high score system to record the food/item or growth of the snake. To implement this part, the following functions are to be added:
+
+-Counter function for each food/item consumed<br/>
+-Display function to display the score (counter)
